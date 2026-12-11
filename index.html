@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipt Gallery privacy policy</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101412);--ink:light-dark(#16201c,#e6ece9);--mute:light-dark(#55625c,#9fb0a8);--acc:light-dark(#03543A,#5fc59b);--slip:light-dark(#f4f7f5,#18201c);--rule:light-dark(#c9d4ce,#33423b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 64px}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.05;margin:0 0 8px;text-wrap:balance;letter-spacing:-.01em}
+.meta{color:var(--mute);font-size:15px;margin:0 0 28px}
+.slip{background:var(--slip);border-radius:6px;padding:22px 24px 18px;margin:0 0 36px;position:relative;
+  -webkit-mask:radial-gradient(circle 7px at 50% 0,#0000 98%,#000) 50% 0/18px 51% repeat-x,radial-gradient(circle 7px at 50% 100%,#0000 98%,#000) 50% 100%/18px 51% repeat-x;
+  mask:radial-gradient(circle 7px at 50% 0,#0000 98%,#000) 50% 0/18px 51% repeat-x,radial-gradient(circle 7px at 50% 100%,#0000 98%,#000) 50% 100%/18px 51% repeat-x}
+.slip h2{font-size:15px;margin:6px 0 12px;color:var(--acc);font-weight:700}
+.slip ul{list-style:none;margin:0;padding:0}
+.slip li{padding:10px 0;border-top:2px dotted var(--rule);display:flex;gap:12px}
+.slip li:first-child{border-top:0}
+.slip b{flex:none;width:1.4em;color:var(--acc)}
+h2{font-size:22px;line-height:1.25;margin:40px 0 10px;text-wrap:balance}
+p,li{max-width:66ch}
+ul.plain{padding-left:1.2em}ul.plain li{margin:6px 0}
+a{color:var(--acc)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<h1>Receipt Gallery privacy policy</h1>
+<p class="meta">Effective 11 December 2026. Applies to the Receipt Gallery app for Android (com.receiptgallery.app).</p>
+
+<section class="slip" aria-label="Summary">
+<h2>In short</h2>
+<ul>
+<li><b>✓</b><span>Your receipts, photos and notes are stored only on your phone. There is no Receipt Gallery account and no Receipt Gallery server.</span></li>
+<li><b>✓</b><span>Text on receipts is read on your phone. Your photos are not sent anywhere to be read.</span></li>
+<li><b>✓</b><span>This version of the app has no ads, no analytics and no tracking, and the developer sells or shares nothing.</span></li>
+<li><b>✓</b><span>The only thing that ever leaves your phone automatically is a password-protected backup in your own Google Drive, and only if you turn that on.</span></li>
+</ul>
+</section>
+
+<h2>What the app stores, and where</h2>
+<p>When you photograph, scan, import or share a receipt into the app, Receipt Gallery keeps:</p>
+<ul class="plain">
+<li>the receipt photos you add;</li>
+<li>details read from them or typed by you, such as the store, date, total, category, label and notes;</li>
+<li>the date and time each receipt was added, and your app settings.</li>
+</ul>
+<p>All of this is kept in the app's private storage on your phone. The developer never receives it and cannot see it. If you uninstall the app, Android deletes it, so make a backup first if you want to keep your receipts.</p>
+<p>Receipts are kept out of Android's automatic Google cloud backup. When you move to a new phone with Android's phone-to-phone transfer, your receipts can be copied directly to the new phone; your backup password is not copied.</p>
+
+<h2>Reading receipts happens on your phone</h2>
+<p>Receipt Gallery reads text from your photos with Google's ML Kit text recognition, which runs entirely on the phone. The receipt scanner screen is ML Kit's document scanner, provided by Google Play services on your phone, and it also works on the phone. The app has switched off ML Kit's usage statistics, so it sends no usage information about text reading. Google Play services is part of Android and works under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+<h2>Permissions the app uses</h2>
+<ul class="plain">
+<li><strong>Camera:</strong> to photograph and scan receipts. Photos are taken only when you choose to.</li>
+<li><strong>Choosing photos:</strong> importing a receipt picture uses Android's photo picker, so the app only gets the photos you pick and cannot see the rest of your gallery.</li>
+<li><strong>Saving to your gallery:</strong> when you tap Save to gallery, the app adds a copy of that receipt photo to Pictures › Receipt Gallery. It does not read your other photos.</li>
+<li><strong>Internet:</strong> used only for Google Drive backup, which is off until you connect it.</li>
+<li><strong>Biometrics and background work:</strong> used by Android's secure storage for your backup password, and to run automatic backups you have scheduled.</li>
+</ul>
+
+<h2>Backups stay in places you choose</h2>
+<p><strong>Backup files.</strong> You can save a backup file of all your receipts to your phone's Downloads folder, or share it to another app. If you set a backup password, the file is encrypted with AES-256 and can only be opened with that password. Your password is kept in Android's secure storage on this phone and is never sent anywhere. If you forget it, the developer cannot recover your backup.</p>
+<p><strong>Google Drive backup (optional).</strong> If you connect Google Drive, the app uploads password-protected backup files to a folder called “Receipt Gallery backups” in your own Google Drive, and keeps only the newest few there. Drive backups always use your backup password, so Google and anyone else with access to your Drive see only encrypted files. To connect, Google asks you to allow the permission “See, edit, create and delete only the specific Google Drive files you use with this app” (drive.file). With it, the app can see only the files and folder it created itself, not anything else in your Drive. The app does not keep your Google password and does not use your Google account for anything else. The connection goes directly from your phone to Google; no developer server is involved. You can disconnect in the app at any time, which revokes the app's access, or remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Backups already in your Drive stay there until you delete them.</p>
+<p>Receipt Gallery's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Sharing happens only when you ask</h2>
+<p>When you export a PDF report, share a photo, or share a backup, Android shows you where to send it, and the file goes only to the app or person you choose. What that app does with it is covered by its own privacy policy.</p>
+
+<h2>What the developer collects: nothing</h2>
+<p>Receipt Gallery has no analytics, crash reporting, advertising or tracking code, and it does not collect device identifiers, location or contacts. The developer does not collect, sell or share any personal data. If you write to the developer, your message and email address are used only to answer you.</p>
+
+<h2>Your control over your data</h2>
+<p>You can edit or delete any receipt in the app at any time. Deleting a receipt removes it and its photos from the app. To delete everything, clear the app's storage in Android settings or uninstall the app. Delete Drive backups in Google Drive, and backup files in your Downloads folder, as you would any other file.</p>
+
+<h2>Children</h2>
+<p>Receipt Gallery is a general-purpose app for keeping receipts. It is not directed at children under 13 and does not knowingly collect information from anyone.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app starts handling data differently, for example by adding paid features or optional ads, this page will be updated before that version is released, and the effective date above will change.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data can be sent to the developer email address shown on Receipt Gallery's Google Play store page.</p>
+
+<footer>Receipt Gallery · privacy policy · effective 11 December 2026</footer>
+</main>
+</body>
+</html>
