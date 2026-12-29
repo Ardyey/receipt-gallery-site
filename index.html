@@ -29,7 +29,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 <body>
 <main>
 <h1>Receipt Gallery privacy policy</h1>
-<p class="meta">Effective 25 December 2026. Applies to the Receipt Gallery app for Android (com.receiptgallery.app).</p>
+<p class="meta">Effective 29 December 2026. Applies to the Receipt Gallery app for Android (com.receiptgallery.app).</p>
 
 <section class="slip" aria-label="Summary">
 <h2>In short</h2>
@@ -38,10 +38,10 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 <li><b aria-hidden="true">✓</b><span>Text on receipts is normally read on your phone. A receipt's photo is sent away to be read only if you agree to AI Scan and tap it on that receipt.</span></li>
 <li><b aria-hidden="true">✓</b><span>The app asks our server which features are switched on. No receipts go with that. A random number the app made for itself goes along only while AI Scan is on or after you ask for a support code.</span></li>
 <li><b aria-hidden="true">✓</b><span>Password-protected backups go to your own Google Drive only if you turn that on.</span></li>
-<li><b aria-hidden="true">✓</b><span>There are no ads and no analytics, and the developer does not sell your data.</span></li>
+<li><b aria-hidden="true">✓</b><span>Ads are optional. The app only loads one when you tap to watch it. The app has no analytics of its own, and the developer does not sell your data.</span></li>
 </ul>
 </section>
-<p>AI Scan, support codes and contact with our server start with version 1.0.4 of the app. Earlier versions don't have them.</p>
+<p>AI Scan, support codes and contact with our server start with version 1.0.4 of the app. Optional ads start with version 1.0.5. Earlier versions don't have them.</p>
 
 <h2>What the app stores, and where</h2>
 <p>Receipt Gallery saves the following when you add a receipt.</p>
@@ -76,9 +76,9 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 <li>Help you when you send us your support code, for example by raising your limit.</li>
 <li>Prevent misuse of AI Scan.</li>
 </ul>
-<p>With the number, the server keeps a short support code made from it, the first and last day the app was in contact, how many scans it made, and any limits, features, end date and short note we set for it. Only the developer can see this record. Cloudflare stores it for us. It is not shared with anyone else or used for advertising.</p>
-<p><strong>How long it is kept.</strong> The record is deleted when our server has not heard from the app for 90 days. Scan counts are deleted after the month they belong to. Cloudflare may be able to restore deleted records for up to 30 more days.</p>
-<p><strong>Uninstalling.</strong> Uninstalling the app or clearing its storage removes the number from your phone. If you install the app again, it makes a new one. The old record stays on the server until the 90 days are over. A phone-to-phone transfer can copy the number to your new phone with your app settings.</p>
+<p>With the number, the server keeps a short support code made from it, the first and last day the app was in contact, how many scans it made, the ads watched for more AI Scans, and any limits, features, end date and short note we set for it. Only the developer can see this record. Cloudflare stores it for us. It is not shared with anyone else or used for advertising.</p>
+<p><strong>How long it is kept.</strong> The record is deleted when our server has not heard from the app for 90 days. If we gave your app a feature for free with no end date, we keep the record for longer so that you don't lose it. We then delete it when you ask us to, or within 90 days of your app's last contact once we end the free feature. If that contact was longer ago, we delete it within a day of ending the feature. Scan counts are deleted after the month they belong to. Cloudflare may be able to restore deleted records for up to 30 more days.</p>
+<p><strong>Uninstalling.</strong> Uninstalling the app or clearing its storage removes the number from your phone. If you install the app again, it makes a new one. The old record stays on the server for as long as described above. A phone-to-phone transfer can copy the number to your new phone with your app settings.</p>
 <p><strong>Asking us to delete it sooner.</strong> Follow these steps before you uninstall the app.</p>
 <ol class="plain">
 <li>Open Settings › About › Support code. If you see "Send and get code", tap it. Copy the code or tap Share to save it, because the next steps hide it.</li>
@@ -88,12 +88,18 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 </ol>
 <p>If you turn AI Scan on or get a support code again later, a new record starts.</p>
 
+<h2>Optional ads</h2>
+<p>Some extras can be unlocked by watching a short ad: more AI Scans, photos in a PDF report, or a week of Google Drive backup. You always choose whether to watch one. Until you tap to watch, the app does not start the ad service.</p>
+<p>The ads come from Google AdMob. When you watch one, Google collects and uses your device's advertising ID and similar identifiers, your IP address (which can show your approximate location), how you interact with the ad, and technical information such as crashes and performance. Google uses this to show ads, measure them and prevent fraud. The app asks Google for ads that are not based on your personal interests, and only for ads suited to a general audience. Your receipts, photos and notes are never shared with Google for ads. Google explains what it does with this information at <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
+<p>In the European Economic Area, the UK and Switzerland, Google asks for your choice before the first ad. You can change it under Settings › About › Ad privacy choices. You can delete or reset your advertising ID in your phone's Google settings.</p>
+<p>When an ad gives you AI Scans, our server makes a random ticket number for it. Google sends that number back to confirm that the ad was watched. The server keeps it with the record of your scans, for up to 40 days.</p>
+
 <h2>Permissions the app uses</h2>
 <ul class="plain">
 <li><strong>Camera:</strong> to photograph and scan receipts. Photos are taken only when you choose to.</li>
 <li><strong>Choosing photos:</strong> importing a receipt picture uses Android's photo picker, so the app only gets the photos you pick and cannot see the rest of your gallery.</li>
 <li><strong>Saving to your gallery:</strong> when you tap Save to gallery, the app adds a copy of that receipt photo to Pictures › Receipt Gallery. It does not read your other photos.</li>
-<li><strong>Internet:</strong> to ask our server which features are switched on, for AI Scan if you agree to it, and for Google Drive backup if you connect it.</li>
+<li><strong>Internet:</strong> to ask our server which features are switched on, for AI Scan if you agree to it, for Google Drive backup if you connect it, and to show an ad you chose to watch.</li>
 <li><strong>Biometrics and background work:</strong> used by Android's secure storage for your backup password, and to run automatic backups you have scheduled.</li>
 </ul>
 
@@ -106,7 +112,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 <p>You can save a PDF or CSV report to Downloads. If you choose Share for a report, photo or backup, Android lets you choose which app or person receives the file. What that app does with it is covered by its own privacy policy.</p>
 
 <h2>What the developer collects</h2>
-<p>Receipt Gallery has no analytics, crash reporting or advertising code. The developer does not collect your location, your contacts or an ID that belongs to your phone, and does not sell personal data.</p>
+<p>Receipt Gallery has no analytics or crash reporting of its own. Ads you choose to watch come from Google AdMob, as described under "Optional ads". Apart from what Google collects when you watch an ad, the app does not collect your location, your contacts or an ID that belongs to your phone. The developer does not sell personal data.</p>
 <p>If you use AI Scan, the photo is processed as described above and not kept by the developer. While AI Scan is on or after you ask for a support code, the developer keeps the record described under "The random number". If you write to the developer, your message and email address are used only to answer you.</p>
 
 <h2>Your control over your data</h2>
@@ -116,12 +122,12 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 <p>Receipt Gallery is a general-purpose app for keeping receipts. It is not directed at children under 13 and does not knowingly collect information from them.</p>
 
 <h2>Changes to this policy</h2>
-<p>If the app starts handling data differently, for example by adding paid features or optional ads, this page will be updated before that version is released, and the effective date above will change.</p>
+<p>If the app starts handling data differently, for example by adding paid features, this page will be updated before that version is released, and the effective date above will change.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy or your data, and requests to delete your record, can be sent to the developer email address shown on Receipt Gallery's Google Play store page.</p>
 
-<footer>Receipt Gallery · privacy policy · effective 25 December 2026</footer>
+<footer>Receipt Gallery · privacy policy · effective 29 December 2026</footer>
 </main>
 </body>
 </html>
